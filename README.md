@@ -1,193 +1,73 @@
-# Landing Page – Museo Nacional del Cacao (Guayaquil)
+# Museo Nacional del Cacao – Landing Page
 
-**Proyecto 02: Explorando la cultura con la web**
-Desarrollo de aplicaciones web y móvil (DAWM) · Facultad de Ingeniería en Electricidad y Computación · ESPOL
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-**Integrantes:** Samuel Villagómez · Niurka Roca
+Landing page informativa del Museo Nacional del Cacao en Guayaquil. Proyecto académico desarrollado para destacar la historia, la cultura y la experiencia turística del cacao ecuatoriano.
 
-🔗 **Sitio publicado:** <https://sam-ai06.github.io/Landing-Page-Museo-del-cacao-GYE/>
+<p align="center">
+  <img src="docs/img/main.png" alt="Página principal del Museo Nacional del Cacao" width="800">
+</p>
 
-![Vista principal de la landing page](docs/img/main.png)
+## Sitio publicado
 
----
+[Visitar la landing page](https://sam-ai06.github.io/Landing-Page-Museo-del-cacao-GYE/)
 
-## Tabla de contenido
+## Acerca del proyecto
 
-1. [Análisis](#1-análisis)
-2. [Planificación](#2-planificación)
-3. [Diseño](#3-diseño)
-4. [Implementación](#4-implementación)
-5. [Despliegue](#5-despliegue)
-6. [Estructura del repositorio](#6-estructura-del-repositorio)
-7. [Bibliografía](#7-bibliografía)
+La página presenta información sobre el Museo Nacional del Cacao mediante cinco secciones:
 
----
+- **Inicio:** presentación del museo.
+- **Origen:** historia y temas principales relacionados con el cacao.
+- **Salas favoritas:** espacios destacados por los visitantes.
+- **Guía de la semana:** actividades y experiencias del museo.
+- **Visítanos:** información de contacto y ubicación.
 
-## 1. Análisis
+El contenido se definió a partir de investigación y entrevistas realizadas a visitantes, con el propósito de organizar la información y facilitar la planificación de una visita.
 
-### 1.1 Contexto
+## Tecnologías y herramientas
 
-El Museo Nacional del Cacao es un espacio ubicado en el centro de Guayaquil, en la calle Panamá. Está dedicado a contar el origen ancestral del grano de cacao en el Ecuador y a resaltar su importancia económica y cultural.
+- HTML5
+- CSS3
+- JavaScript
+- jQuery
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- [GitHub Pages](https://pages.github.com/)
 
-El museo ofrece un recorrido por diversas salas que, en conjunto, recopilan más de 4000 años de historia del cacao: desde sus orígenes y la época precolombina, pasando por la colonia, hasta el auge de las exportaciones ecuatorianas a finales del siglo XX.
+El proyecto utiliza como punto de partida la plantilla **Editorial**, de [HTML5 UP](https://html5up.net/editorial), que fue adaptada a las necesidades del sitio.
 
-La página propuesta **no pretende reemplazar** la página oficial del museo. Su objetivo es resaltar los aspectos que, según las entrevistas realizadas a visitantes, resultan más llamativos y justifican la visita, además de funcionar correctamente en distintos dispositivos, desde computadoras de escritorio hasta móviles.
+## Ejecución local
 
-### 1.2 Obtención de información
+1. Clona este repositorio:
 
-La información se recopiló mediante investigación sobre el museo y **entrevistas a visitantes**. Con ellas se conocieron sus motivaciones, hábitos de visita, expectativas y las dificultades que pueden aparecer durante el recorrido:
+   ```bash
+   git clone https://github.com/Sam-ai06/Landing-Page-Museo-del-cacao-GYE.git
+   ```
 
-- Algunos visitantes tuvieron dificultad para entender el orden de las salas: la señalética existe, pero es poco visible.
-- Hubo dudas sobre si es posible contar con un guía durante la visita.
-- La información no está centralizada y resulta poco clara.
-- Les gustaría que, además de la visita, hubiera actividades recreativas: teatro, talleres, degustación y actividades temáticas del mes.
+2. Abre la carpeta del proyecto en Visual Studio Code.
+3. Abre `index.html` directamente en el navegador o utiliza Live Server para visualizar la página durante el desarrollo.
 
-### 1.3 Organización del contenido
+## Documentación
 
-La página cuenta con 5 secciones:
+La documentación detallada del proyecto se encuentra en la Wiki del repositorio:
 
-#### i. Inicio
+[Consultar la Wiki – Documentación del proyecto](https://github.com/Sam-ai06/Landing-Page-Museo-del-cacao-GYE/wiki/Documentacion-page)
 
-Capta la atención del usuario y presenta de forma rápida el museo y un poco de su historia. Contiene un titular y una fotografía llamativa tomada en el museo.
+Allí se describen el análisis, las entrevistas, los requerimientos, la planificación, las alternativas de diseño, la implementación y el despliegue.
 
-![Sección Inicio](docs/img/main.png)
+## Integrantes
 
-#### ii. Origen
+- Samuel Villagómez
+- Niurka Roca
 
-Narra el recorrido del cacao desde sus inicios y los temas principales de enfoque del museo: Cultura Mayo-Chinchipe, Cacao Nacional, Epicentro Genético y Uso Precolombino.
+**Proyecto 02: Explorando la cultura con la web**  
+Desarrollo de Aplicaciones Web y Móvil (DAWM)  
+Facultad de Ingeniería en Electricidad y Computación – ESPOL
 
-![Sección Origen](docs/img/origen.png)
+## Créditos
 
-#### iii. Salas favoritas
-
-Durante las entrevistas se identificaron las tres salas preferidas por los visitantes. Esta sección las destaca y comenta brevemente cómo las perciben: **Tradición Montubia**, **Balsa Manteño-Huancavilca** y **Sala de la familia**.
-
-![Sección Salas favoritas](docs/img/salasfavs.png)
-
-#### iv. Guía de la semana
-
-Como muchos visitantes mostraron interés en actividades adicionales dentro del museo, se agregó un apartado donde se publican las actividades de la semana (por ejemplo, la cata de chocolate).
-
-![Sección Guía de la semana](docs/img/guiaSemana.png)
-
-#### v. Visítanos
-
-Reúne los medios de contacto del museo.
-
-![Sección Visítanos](docs/img/visitanos.png)
-
-| Dato | Información |
-|------|-------------|
-| Correo | museodelcacao@uni.gob.ec |
-| Teléfono | (04) 259-2100 |
-| Horario | Martes a domingo, 10:00 a 17:00 |
-| Dirección | Calle Panamá, Guayaquil, Ecuador |
-
-### 1.4 Requerimientos derivados de las entrevistas
-
-| Sección | Propósito | Datos que se presentan |
-|---------|-----------|------------------------|
-| Guía de la semana | Resolver la necesidad de actividades recreativas dentro del museo expresada por los visitantes. | Talleres y recorridos con imágenes e información previa. |
-| Inicio | Centralizar la información con contexto previo y el objetivo del museo. | Título de bienvenida, contexto breve y una imagen llamativa. |
-| Origen | Estructurar los 4 temas principales del museo para guiar al usuario sobre la secuencia de las salas. | 4 bloques con información de: Cultura Mayo-Chinchipe, Cacao Nacional, Epicentro Genético y Uso Precolombino. |
-| Salas favoritas | Invitar e incentivar a nuevos usuarios a visitar el museo. | Ubica las 3 salas destacadas: Tradición Montubia, Balsa Manteño-Huancavilca y Sala de la familia. |
-| Visítanos | Facilitar de forma clara los datos de contacto del museo para resolver dudas de los visitantes. | Ubicación exacta, horarios de atención, correo y teléfono directo. |
-
----
-
-## 2. Planificación
-
-### Herramientas de trabajo
-
-| Herramienta | Uso |
-|-------------|-----|
-| **GitHub** | Alojamiento del repositorio y control de versiones. |
-| **Visual Studio Code** | Editor de texto principal para construir la página. |
-| **Live Server** | Extensión de VS Code para previsualizar la página mientras se hacen cambios. |
-
-### Integrantes y roles
-
-| Integrante | Rol |
-|------------|-----|
-| Samuel Villagómez | Búsqueda de la plantilla y desarrollo de la sección de presentación de la página. |
-| Niurka Roca | Desarrollo de la galería de imágenes y modificación del menú de navegación. |
-
----
-
-## 3. Diseño
-
-### 3.1 Tabla comparativa de diseños potenciales
-
-| | Diseño 1 | Diseño 2 | Diseño 3 |
-|---|----------|----------|----------|
-| **Plantilla** | [Editorial](https://html5up.net/editorial) | [Forty](https://html5up.net/forty) | [Future Imperfect](https://html5up.net/future-imperfect) |
-| **Sección principal** | Título, imagen lateral y descripción. | Banner principal con imagen de fondo, título por encima y un breve mensaje como subtítulo. | Banner que inicia con logo y el título de la plantilla. |
-| **Navegación** | Lateral izquierda, desplegable y *responsive*. | Superior, fija por defecto; no se puede plegar ni desplegar. | Superior, fija por defecto; no se puede plegar ni desplegar. |
-| **Galería** | Cada imagen tiene subtítulo y descripción breve; ideal para presentar las salas relevantes. | Mosaico de imágenes; al hacer clic se abre una página dedicada. | Un `div` por imagen con descripción breve y un botón hacia su página dedicada. |
-
-### 3.2 Plantilla elegida y justificación
-
-Se eligió la plantilla HTML **Editorial** de HTML5 UP.
-
-Su página inicial propone un título, una descripción y una imagen que la complementa, lo que resultó ideal para migrar la información de la sección principal existente. Además, se reemplazó la galería de imágenes con descripción por las **salas que los entrevistados consideraron más cautivadoras e interesantes**, de modo que la información queda concentrada en la misma página, pero en una sección distinta de la principal.
-
----
-
-## 4. Implementación
-
-### Personalización de la plantilla
-
-Sobre la plantilla Editorial se adaptaron el menú lateral (Inicio, La historia, Salas del museo, Visítanos), la presentación, la sección Origen, la galería de salas favoritas, la Guía de la semana y los datos de contacto.
-
-![Galería de la página personalizada](docs/img/galeria.png)
-
----
-
-## 5. Despliegue
-
-El sitio se publica con **GitHub Pages** desde la rama `main`, carpeta raíz (`/ (root)`).
-
-🔗 <https://sam-ai06.github.io/Landing-Page-Museo-del-cacao-GYE/>
-
-### Pruebas en distintas pantallas
-
-Se verificó el comportamiento *responsive* con las herramientas de desarrollo del navegador.
-
-**Tablet (768 px)**
-
-![Vista en tablet](docs/img/tablet.png)
-
-**Móvil (375 px)**
-
-![Vista en móvil](docs/img/movil.png)
-
----
-
-## 6. Estructura del repositorio
-
-```text
-Landing-Page-Museo-del-cacao-GYE/
-├── index.html          # Página principal (en la raíz, requerido por GitHub Pages)
-├── README.md           # Documentación del proyecto
-└── docs/
-    └── img/            # Capturas usadas en este README
-        ├── galeria.png
-        ├── guiaSemana.png
-        ├── main.png
-        ├── movil.png
-        ├── origen.png
-        ├── salasfavs.png
-        ├── tablet.png
-        └── visitanos.png
-```
-
-> Los demás archivos (CSS, JavaScript, imágenes de la plantilla) siguen la estructura propia de la plantilla Editorial.
-
----
-
-## 7. Bibliografía
-
-- HTML5 UP. *Editorial*. <https://html5up.net/editorial>
-- HTML5 UP. *Forty*. <https://html5up.net/forty>
-- HTML5 UP. *Future Imperfect*. <https://html5up.net/future-imperfect>
-- Entrevistas realizadas a visitantes del Museo Nacional del Cacao, Guayaquil.  
+Plantilla base: [Editorial – HTML5 UP](https://html5up.net/editorial).
